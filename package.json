@@ -13,7 +13,7 @@
   "dependencies": {
     "express": "^4.17.1",
     "socket.io": "^2.3.0",
-    "ua-parser-js": "0.7.20",
+    "ua-parser-js": "0.7.42",
     "useragent": "^2.3.0"
   },
   "author": "",
